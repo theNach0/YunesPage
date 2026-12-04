@@ -4,7 +4,6 @@ title: "Electrical Engineer"
 description: "Electrical Engineer | Northrop Grumman AESA Radar Specialist"
 name: "Spencer Yunes"
 location: "Baltimore, MD"
-email: "contact@yuneshq.com"
 linkedin: "https://linkedin.com/in/spencer-yunes"
 
 # Professional Summary
